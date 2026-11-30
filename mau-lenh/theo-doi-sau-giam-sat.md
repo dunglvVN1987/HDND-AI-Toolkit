@@ -19,3 +19,18 @@ Không tạo số liệu, minh chứng, kết luận hay thời hạn chưa có 
 ```
 
 **Kiểm tra:** so sánh danh mục đối tượng và thời hạn với kết luận gốc; xác minh tình trạng thực tế và nguồn của từng biến động trước khi trình.
+
+## Tách hoàn thành một khâu, hoàn thành nhiệm vụ và mức xác minh
+
+Bổ sung ngày 30/11/2026. Có thể áp dụng cho theo dõi nhiệm vụ tham mưu, công tác Đảng và tổng hợp KPI.
+
+```text
+Cập nhật [biểu] tại [mốc chốt] theo từng mã nhiệm vụ, chỉ dùng các tài liệu được phép.
+Tách thành các cột độc lập: sản phẩm được giao; khâu cần hoàn thành; trạng thái xử lý; mức xác minh; ngày hoàn thành có nguồn; hạn gốc; hạn điều chỉnh và căn cứ; minh chứng; việc còn lại.
+Phân biệt nguồn: người giao việc xác nhận; danh mục/ảnh văn bản đi; toàn văn sản phẩm đã đọc; chứng cứ kết quả thực tế. Ghi đúng nguồn đã có, không đồng nhất các mức này.
+Chỉ đóng nhiệm vụ khi sản phẩm đáp ứng phạm vi giao việc. Một công văn có thể đủ cho nhiệm vụ góp ý nhưng không tự chứng minh kiến nghị giám sát đã được thực hiện. Nhiệm vụ nhiều phần phải kiểm tra từng phần.
+Nếu có xác nhận mới của người dùng sau thời điểm chốt biểu, ghi nhật ký bổ sung và trạng thái do người dùng xác nhận; không nói đã đọc toàn văn khi chưa đọc.
+Tính đúng hạn theo hạn áp dụng có căn cứ và ngày hoàn thành được xác nhận. Quá ngày hạn nhưng thiếu minh chứng thì ghi “đã qua hạn, chưa xác minh kết quả”, không tự kết luận chưa thực hiện.
+Khi tổng hợp KPI, đếm theo mã sản phẩm và phạm vi công việc; không đếm lại một sản phẩm ở nhiều nhóm. Tách kết quả tuần, lũy kế và phần còn thiếu. Không quy đổi sang điểm nếu thiếu tiêu chí áp dụng.
+Trước khi ghi vào Excel, đối chiếu tên cột, kiểu ngày, liên kết nguồn và mã; báo ô lệch cột hoặc ngày dạng số chưa chuyển đổi, không coi chúng là nguồn hợp lệ.
+```
