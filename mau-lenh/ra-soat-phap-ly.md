@@ -42,3 +42,17 @@ Với dự thảo sửa đổi, thay thế hoặc có nhiều nhóm nội dung, 
 Nêu chứng cứ nào có thể làm thay đổi kết luận; khi chưa đủ nguồn, đề xuất cách xin ý kiến và xử lý tiến độ mà không tự đặt thêm hoặc bỏ thủ tục.
 Sau khi hồ sơ được giải quyết, lưu một bài học: điều kiện nào quyết định kết quả, nguồn đã kiểm chứng, ngoại lệ và ngày cần rà soát lại. Chỉ lưu quy tắc tổng quát được phép công bố vào kho chung.
 ```
+
+## Phân loại nội dung giải quyết giữa hai kỳ họp
+
+Bổ sung ngày 30/11/2026 — đây là cách tổ chức kiểm tra, không xác lập nghĩa vụ pháp lý.
+
+```text
+Rà soát [tờ trình, thông báo, công văn trả lời, phụ lục mẫu] trong khoảng giữa [hai kỳ họp], tại [thời điểm áp dụng].
+Tách từng vấn đề trong mỗi văn bản và gán mã riêng. Một văn bản trả lời nhiều tờ trình không được làm mất từng nội dung; một việc có nhiều văn bản không được đếm thành nhiều việc.
+Lập bảng: mã nội dung | văn bản đề nghị | nội dung thực tế đã được xử lý | văn bản trả lời và vị trí | chủ thể thực hiện | căn cứ thẩm quyền | nghĩa vụ báo cáo/trình xem xét tiếp nếu có | tài liệu còn thiếu.
+Phân biệt lấy ý kiến, giao nghiên cứu, quyết định thuộc thẩm quyền và nội dung cần HĐND xem xét. Không đưa tất cả công văn trả lời vào nhóm đã quyết định.
+Xác minh riêng thẩm quyền xử lý và nghĩa vụ báo cáo HĐND: ghi điều/khoản/điểm, điều kiện, thời điểm và hiệu lực đã kiểm tra; chưa đủ thì đánh dấu chưa kết luận.
+Phụ lục kỳ trước chỉ là mẫu cấu trúc và danh sách tham khảo, không phải căn cứ chứng minh thẩm quyền hoặc thủ tục ở kỳ mới.
+Đưa danh sách dự kiến đưa vào báo cáo, chưa đưa vào và cần xác minh; mỗi lựa chọn có lý do và phản biện ngắn. Sau khi được chốt, rút một quy tắc phân loại cùng ngoại lệ, chỉ dùng ví dụ giả định khi lưu vào mẫu công khai.
+```
