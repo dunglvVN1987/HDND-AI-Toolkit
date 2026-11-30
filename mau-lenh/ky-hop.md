@@ -34,3 +34,16 @@ Lập bảng lỗi: mã | mục/trang phần lời | tên biểu và dòng/ô | 
 
 Ưu tiên sai Ban, thiếu hồ sơ, lệch số tổng trước lỗi trình bày. Nếu không đọc được phụ biểu hoặc một phần tài liệu, ghi chưa kiểm tra được phần tương ứng; không báo khớp. Sau khi sửa, đối chiếu lại các dòng thay đổi và tổng liên quan.
 ```
+
+## Giữ nguyên điều kiện khi cập nhật nội dung lùi, bổ sung hoặc chuyển kỳ
+
+Bổ sung ngày 30/11/2026.
+
+```text
+Rà soát thay đổi chương trình tại [mốc chốt] từ [danh mục, công văn đề nghị, dự thảo trả lời, văn bản đã ban hành và chỉ dẫn mới được xác nhận].
+Với mỗi nội dung, ghi riêng: đề nghị của cơ quan trình; ý kiến tham mưu; ý kiến đã được cấp có thẩm quyền xác nhận; kỳ đích cụ thể hoặc điều kiện trình kỳ gần nhất; trạng thái hồ sơ; phân công thẩm tra.
+Không coi bản mới tải lên hoặc bản sạch là văn bản đã ban hành. Nếu chỉ dẫn mới khác tệp đang dùng, ghi rõ hai nguồn và đề nghị xác nhận bản chủ đạo; không âm thầm chọn theo tên tệp.
+Phân biệt “lùi khỏi kỳ này”, “trình kỳ gần nhất khi đủ điều kiện” và “ấn định kỳ/tháng cụ thể”. Giữ nguyên điều kiện về hoàn thiện hồ sơ, thẩm tra và thủ tục; không tự gắn ngày/tháng chưa được quyết định.
+Mỗi thay đổi phải chỉ ra những nơi cần cập nhật đồng bộ: danh mục, công văn, phân công thẩm tra, kịch bản và biểu theo dõi. Giữ dấu vết nội dung cũ, nguồn thay đổi và ngày cập nhật.
+Kiểm tra quan hệ thời gian: sản phẩm chuẩn bị trước kỳ họp khác với báo cáo kết quả sau kỳ họp. Không ghi kết quả chính thức của sự kiện chưa diễn ra.
+```
